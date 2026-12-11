@@ -1,3 +1,14 @@
+> **⚠️ Superseded — this is an archived profile README.**
+>
+> The active GitHub account is **[@alizafarbati](https://github.com/alizafarbati)** and the maintained profile README lives at
+> **[github.com/alizafarbati/alizafarbati](https://github.com/alizafarbati/alizafarbati)**.
+>
+> A GitHub profile README only renders from a repository named exactly after the username, so this
+> repository (`AliZafar780`) no longer renders anywhere on the profile. It is kept for history.
+>
+> → **Go to the current profile: [github.com/alizafarbati](https://github.com/alizafarbati)**
+
+---
                    ::::::::::::::--                                           
                                   -:::::::::----:::--:----::                                        
                                =-:::::::::----:::::::::----:-=                                      
